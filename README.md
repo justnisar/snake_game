@@ -1,6 +1,7 @@
 # Snake
 
 This repository includes a browser-playable version of Snake for GitHub Pages.
+Play online at <https://justnisar.github.io/snake_game/>.
 Open `index.html` in a browser to play locally. Use the arrow keys or WASD on
 desktop, or the on-screen direction buttons on a touch device.
 
